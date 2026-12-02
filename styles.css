@@ -1,0 +1,160 @@
+* {
+      font-family: "Poppins", sans-serif;
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+}
+
+
+.links {
+    color: #000000;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 21px;
+    letter-spacing: 0.88px;
+    text-align: center;
+    margin-left: 30px;
+    cursor: pointer;
+}
+
+button {
+ 
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 24px;
+    letter-spacing: 1px;
+    margin-left: 28px;
+    color: #FFFFFF;
+    background: #6FBF44;
+    border: none;
+    width: 124px;
+    height: 51px;
+    border-radius: 6px;
+    border-width: 1px;
+    cursor: pointer;
+}
+
+button:hover {
+    opacity: 0.8;
+}
+
+main {
+   margin-top: 40px;
+   margin-left: 50px;
+}
+
+img {
+    display: inline-block;
+    width: 595px;
+    height: 500px;
+    margin-top: 246px;
+    margin-left: 121px;
+
+}
+
+header {
+    display: inline-block;
+}
+
+h1 {
+    width: 582px;
+    height: 164px;
+    margin-top: 342px;
+    margin-left: 80px;
+    font-weight: 700;
+    font-size: 62px;
+    line-height: 82px;
+    letter-spacing: 0.6px;
+    color: #161A49;
+    margin-bottom: 45px;
+
+}
+
+p {
+    width: 493px;
+    height: 99px;
+    margin-top: 15px;
+    margin-left: 80px;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 33px;
+    letter-spacing: 0.5px;
+    margin-bottom: 45px;
+
+}
+
+.link-more {
+    width: 112px;
+    height: 27px;
+    margin-left: 80px;
+    font-weight: 500;
+    font-size: 18px;
+    line-height: 100%;
+    letter-spacing: 1px;
+    color: #57fa00;
+    cursor: pointer;
+}
+
+
+@media screen and (max-width: 1295px) {
+    
+    main > .links {
+        display: none;
+    }
+
+   button {
+    margin: 0;
+    padding: 0;
+    width: 91px;
+    height: 31px;
+    margin-left: 555px;
+    font-weight: 500;
+    font-size: 12px;
+    line-height: 100%;
+    letter-spacing: 1px;
+    color: #FFFFFF;
+    background: #6FBF44;
+
+   }
+
+   img {
+    width: 312px;
+    height: 288px;
+    margin: 150px auto 10px auto,
+    
+
+   }
+
+   h1 {
+    width: 278px;
+    height: 60px;
+    font-weight: 700;
+    font-size: 30px;
+    line-height: 30px;
+    letter-spacing: 0.6px;
+    text-align: center;
+    color: #161A49;
+
+   }
+
+   p {
+    width: 304px;
+    height: 165px;
+    color: #4B505A;
+    text-align: center;
+
+   }
+
+   .link-more {
+    width: 112px;
+    height: 27px;
+    font-weight: 500;
+    font-size: 18px;
+    line-height: 100%;
+    letter-spacing: 1px;
+    color: #6FBF44;
+    
+
+   }
+}
+
